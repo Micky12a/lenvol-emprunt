@@ -1,0 +1,22 @@
+{
+  "id": "/admin",
+  "name": "L'envol · Gestion des emprunts",
+  "short_name": "L'envol",
+  "description": "Gestion du prêt d'ordinateurs : demandes, guichet, contrats et retours.",
+  "lang": "fr",
+  "start_url": "/admin",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff7df",
+  "theme_color": "#E2000F",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Guichet", "url": "/admin/guichet" },
+    { "name": "Demandes", "url": "/admin/demandes" },
+    { "name": "Emprunts et contrats", "url": "/admin/emprunts" }
+  ]
+}
